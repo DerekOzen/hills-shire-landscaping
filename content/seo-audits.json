@@ -1,0 +1,105 @@
+{
+  "pg-35": {
+    "pageId": "pg-35",
+    "path": "/",
+    "score": 50,
+    "summary": "The home page has a clear entity intro and real local context, but its title borrows suburb terms owned by location pages, the copy is full of em dashes, it has no comparison table, uses generic 'Learn more' anchors, carries only generic schema, and makes several claims that need client verification.",
+    "suggestedTitle": "Landscaping The Hills Shire | Hill Shire Landscaping",
+    "suggestedMeta": "Family-owned landscapers serving The Hills Shire for 15+ years. Soft and hard landscaping for homes and businesses, built to last. Call 0451 267 287.",
+    "schemaRecommendation": "Replace the single 'Custom' block with one @graph containing: Organization and a specific LocalBusiness subtype (e.g. HomeAndConstructionBusiness) with the confirmed name, phone, email, 23 Castle Hill Rd address, geo, areaServed 'The Hills Shire NSW', openingHours and sameAs to the real Business Profile; WebSite; WebPage; and BreadcrumbList. The LocalBusiness image must be an /uploads/ file, not the base64 data URI held in the fact register. Add FAQPage only if its question and answer text exactly mirrors the six visible FAQs. Do not include AggregateRating or Review unless sourced from the ve",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The title is about 85 characters and names Castle Hill, Kellyville and Dural, which /service-areas/landscaping-castle-hill, /landscaping-kellyville and /landscaping-dural own.",
+        "fix": "Shorten the title to the home page's own umbrella term, for example 'Landscaping The Hills Shire | Hill Shire Landscaping', and leave suburb names to their location pages.",
+        "rule": "M7"
+      },
+      {
+        "category": "style",
+        "severity": "high",
+        "issue": "Em dashes appear in the meta description and throughout the body, for example 'Full backyard makeovers — soft & hard', 'Yes — both' and 'no call-out fee' sentences.",
+        "fix": "Replace every em and en dash in the meta, cards, about section and FAQs with a comma, full stop or hyphen, then re-scan.",
+        "rule": "M26"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page has no semantic comparison or decision table.",
+        "fix": "Add a 'Which landscaping service do I need?' table under a question heading, mapping each customer situation to the service, typical scope and a link to the owning money page, using no invented prices.",
+        "rule": "M14"
+      },
+      {
+        "category": "links",
+        "severity": "high",
+        "issue": "Service cards use eight generic 'Learn more' anchors, and the body prose contains no descriptive in-sentence links to money pages.",
+        "fix": "Weave KET exact-match anchors such as 'retaining walls', 'turf laying' and 'tree services' into the prose beside each card, outside any whole-card link, and drop the generic 'Learn more' text.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The 'free on-site quote', 'obligation-free' and 'no call-out fee' claims appear in the meta, hero, process and FAQ, but none are in the confirmed client facts.",
+        "fix": "Verify with the client that quotes are free and that no call-out fee applies before keeping these claims; otherwise reword them to 'book a quote'.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The H2 'Landscapers Servicing Castle Hill, Kellyville, Baulkham Hills & The Hills District' targets suburbs owned by location pages, including /service-areas/landscaping-baulkham-hills.",
+        "fix": "Retitle it to a Hills Shire coverage heading and link each suburb in the list to its location page using its exact location anchor, for example 'Landscaping in Baulkham Hills'.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ 'Do you do both soft and hard landscaping?' is also answered on /landscape-design-construction.",
+        "fix": "Keep a one-sentence answer here that links to /landscape-design-construction with the anchor 'landscape design and construction', or move the full answer there.",
+        "rule": "M32"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The named testimonials (Sarah M., David T., Priya K.) are not confirmed as verified Google Business Profile reviews, and the confirmed licence is not shown on the page.",
+        "fix": "Verify with the client that the quotes are word-for-word GBP reviews, and display the licence with its number once the client supplies it.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The FAQ 'How much does landscaping cost?' gives no direct answer and does not link to the cost guide that owns the topic.",
+        "fix": "Open with a direct 40-60 word answer covering the cost factors, and link to /landscaping-cost-the-hills-shire with the anchor 'landscaping cost in The Hills Shire'.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The H1 'Landscaping in The Hills Shire, done properly.' is close to the /services H1 and the /service-areas H1, and several headings are generic CTA templates ('Get a free quote', 'Ready to transform your yard?').",
+        "fix": "Make the H1 clearly distinct from both sibling H1s while keeping the home head term, and replace the CTA headings with researched question headings.",
+        "rule": "M10/M12"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "The schema is a single generic 'Custom' type with no LocalBusiness, BreadcrumbList or FAQPage, and the confirmed business image is a base64 data URI.",
+        "fix": "Generate a page-specific @graph as set out in schemaRecommendation, with the image served as an /uploads/ file.",
+        "rule": "M1/M2/M3"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The page carries only one image, below the three-image floor.",
+        "fix": "Add at least two original project photos as /uploads/ files with alt text and width/height, listing any missing photos for the client.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-24T05:10:53.022Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "the hills",
+      "from": "title"
+    }
+  }
+}
