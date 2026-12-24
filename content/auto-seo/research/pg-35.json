@@ -1160,5 +1160,331 @@
       ],
       "tables": 0
     }
-  ]
+  ],
+  "report": {
+    "summary": "The home page targets landscaping in The Hills Shire with solid service coverage, 6 FAQs and clear local trust points, but at 1,074 words it is about half the length of the strongest rankers (A1 Gardening 2,239, Hills Landscapers 2,057) and carries no schema. The biggest gaps against the ranking set are Hills-specific site conditions, a structured decision table, LocalBusiness and Service schema, and visible licence and project proof.",
+    "scoreNow": 60,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "The page covers 8 services, more than most competitors, but has no section on local terrain and block types, which A1 Gardening covers in 6 H2s and Hawkins in 1, and no council or site considerations, which Hawkins covers."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "The title uses 'Landscaping The Hills Shire' and the H1 uses a close variant, but 'hills landscaping' (210) and 'hill landscaping' (210) never appear as phrases in the body copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 6 commercial FAQs, matching A1 Gardening's 6, while the other 4 competitors have none, though the cost answer does not link to the cost guide."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "At 1,074 words the page is ahead of Hawkins (657) and Greenway (215) but well short of A1 Gardening (2,239) and Hills Landscapers (2,057), mainly because it lacks local-conditions depth."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "The page has a clean H1, 7 H2s and a 4-step process, but it has 0 tables, as do all 5 competitors, so it misses the decision-table opportunity none of them have taken."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema types, while A1 Gardening carries 9 types including Service and AdministrativeArea and Urban Landscaping carries LocalBusiness and Organization."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "The page shows 15+ years, family ownership and 3 named reviews, but it never states that the business is licensed and has no project examples, while Hawkins shows 3 projects and Urban shows 6 detailed reviews."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in title and H1",
+        "evidence": "Title: Landscaping The Hills Shire | Hill Shire Landscaping; H1: Landscaping in The Hills Shire, done properly."
+      },
+      {
+        "topic": "Full service overview",
+        "evidence": "H2: Landscaping & Garden Services Across The Hills Shire, with 8 service H3s"
+      },
+      {
+        "topic": "Soft and hard landscaping in-house",
+        "evidence": "Both soft & hard landscaping, done in-house, planted or built"
+      },
+      {
+        "topic": "Experience and family ownership",
+        "evidence": "H2: Your Local, Family-Owned Hills District Landscapers; 15+ years shaping yards right across The Hills Shire"
+      },
+      {
+        "topic": "Quote process",
+        "evidence": "H2: Simple, from quote to finished yard, with 4 steps"
+      },
+      {
+        "topic": "Free, itemised quotes with no call-out fee",
+        "evidence": "Honest, itemised quotes, no surprises, no call-out fee"
+      },
+      {
+        "topic": "Suburb coverage list",
+        "evidence": "H2: Landscapers Servicing Castle Hill, Kellyville, Baulkham Hills & The Hills District, listing 19 suburbs"
+      },
+      {
+        "topic": "Customer reviews",
+        "evidence": "H2: Trusted by Homeowners Across The Hills Shire, with reviews from Castle Hill, Kellyville and Dural"
+      },
+      {
+        "topic": "Commercial FAQs",
+        "evidence": "H2: Frequently asked questions, with 6 Q&As on scope, areas, quotes, cost, trees and experience"
+      },
+      {
+        "topic": "Local soil and slope awareness",
+        "evidence": "Solid, engineered retaining walls built for the slopes and clay soils of The Hills Shire"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Hills Shire site conditions: slopes, clay, acreage and new estates",
+        "why": "A1 Gardening, the exact-match ranker, gives this 6 H2s and Hawkins covers site considerations. 'hills landscape' has 210 searches.",
+        "keywords": [
+          "hills landscape",
+          "landscaping the hills shire"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "LocalBusiness, Service and FAQPage schema with areaServed",
+        "why": "3 of 5 competitors carry Organization or LocalBusiness schema and A1 Gardening adds Service and AdministrativeArea. This page has none.",
+        "keywords": [
+          "landscaping the hills shire"
+        ],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "'Which service do I need' decision table",
+        "why": "None of the 5 competitors has a table, so this is open information gain. The Nifty home page rule requires one.",
+        "keywords": [
+          "hills landscaping",
+          "hill landscaping"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Problem and scenario set for Hills yards",
+        "why": "No competitor speaks to specific situations such as a sloping yard, water pooling on clay, or a bare new-estate block. The Nifty rule asks for 6 or more on the home page.",
+        "keywords": [
+          "hills landscaping"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Visible licence statement",
+        "why": "The client is licensed but the page never says so. Greenway shows a trust line ('Fully Insured All Work Guaranteed').",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Council and planning considerations, without promising approvals",
+        "why": "Hawkins has H3s on council approvals, DA requirements and site considerations. The page should give honest guidance only and never guarantee approval.",
+        "keywords": [
+          "landscaping the hills shire"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Commercial property landscaping",
+        "why": "Commercial property managers are a stated audience but the page speaks only to homeowners.",
+        "keywords": [
+          "hills landscaping"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Recent projects in The Hills Shire",
+        "why": "Hawkins shows 3 projects and Urban shows detailed job reviews. This needs real client job details and photos only.",
+        "keywords": [
+          "hill landscaping"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "landscaping the hills shire",
+        "volume": null,
+        "intent": "local",
+        "inPage": true,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "hills landscaping",
+        "volume": 210,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "opening paragraph and the 'Which service do I need' H2"
+      },
+      {
+        "keyword": "hill landscaping",
+        "volume": 210,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "site conditions section"
+      },
+      {
+        "keyword": "hills landscape",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "site conditions H2"
+      },
+      {
+        "keyword": "landscapers the hills shire",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "About section and meta"
+      }
+    ],
+    "recommended": {
+      "title": "Landscaping The Hills Shire | Hill Shire Landscaping",
+      "meta": "Family-owned, licensed landscapers with 15+ years across The Hills Shire. Design, gardening, retaining walls, paving, turf and tree services. Free quotes.",
+      "h1": "Landscaping in The Hills Shire by a Local Family Team"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Landscaping in The Hills Shire by a Local Family Team",
+        "what": "Open with an answer-first line that defines what the business does and covers: landscaping across The Hills Shire, soft and hard, from a licensed family team with 15+ years. Work in 'hills landscaping' naturally and link to /service-areas."
+      },
+      {
+        "action": "add",
+        "section": "Landscaping for the Hills Shire landscape: slopes, clay and big blocks",
+        "what": "Explain how slopes, clay soils, acreage around the rural north and new estate blocks change the work, and use 'hills landscape' and 'hill landscaping' in that context. Mention retaining walls and turf briefly and link to /retainer-walls and /turf-laying rather than expanding on them."
+      },
+      {
+        "action": "add",
+        "section": "Which landscaping service does your yard need?",
+        "what": "Add a semantic table with columns for the situation, the service that fixes it and the page link, for example overgrown beds to /gardener and /weeding, a sloping yard to /retainer-walls, a tired lawn to /turf-laying, a full makeover to /landscape-design-construction, and paths and driveways to /pavers. Do not include timings or prices."
+      },
+      {
+        "action": "add",
+        "section": "Sound familiar? Common Hills Shire yard problems we fix",
+        "what": "Write at least 6 short scenarios in the customer's words, each with a 2 to 4 sentence answer and a link to the money page that owns the fix. Examples: soil washing off a slope, water pooling on clay, a bare new-estate yard, an overhanging gum, weeds through pavers, and a garden that is too much to keep up with."
+      },
+      {
+        "action": "add",
+        "section": "Landscaping for commercial properties in The Hills Shire",
+        "what": "Speak to commercial property owners and managers about ongoing grounds maintenance and landscape works. Only state services the client confirms."
+      },
+      {
+        "action": "improve",
+        "section": "Your Local, Family-Owned Hills District Landscapers",
+        "what": "Add a clear 'Licensed landscapers' statement and leave a placeholder for the licence number, which is a client input. Add insurance only if the client confirms it."
+      },
+      {
+        "action": "add",
+        "section": "Planning and council considerations",
+        "what": "Give a brief, honest note that some walls and structures may need council consideration and that the team can advise. Never promise approvals or exact completion timelines."
+      },
+      {
+        "action": "improve",
+        "section": "Frequently asked questions",
+        "what": "Rewrite each answer answer-first in 40 to 60 words. In the cost answer, mention the topic briefly and link to /landscaping-cost-the-hills-shire instead of expanding cost content here."
+      },
+      {
+        "action": "improve",
+        "section": "Trusted by Homeowners Across The Hills Shire",
+        "what": "Confirm the 3 reviews come from the Google Business Profile and replace any that cannot be verified. Add real recent project write-ups with photos once the client supplies them."
+      },
+      {
+        "action": "improve",
+        "section": "Sitewide copy and schema",
+        "what": "Remove every em dash from the title, meta and body copy. Add LocalBusiness with areaServed The Hills Shire and no street address, plus Service, BreadcrumbList and FAQPage schema that mirrors the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do you do both soft and hard landscaping?",
+        "a": "Yes. Hill Shire Landscaping handles both in-house. Soft landscaping covers the living side of a yard, such as turf, garden beds, planting and mulch. Hard landscaping covers the built side, such as retaining walls, paving and driveways. Most Hills Shire yards need a mix of both, so one team handles the lot."
+      },
+      {
+        "q": "Which areas of The Hills Shire do you cover?",
+        "a": "We cover every suburb in The Hills Shire, including Castle Hill, Kellyville, Baulkham Hills, Bella Vista, Rouse Hill, Dural, Kenthurst, Glenhaven and Annangrove. We are a local team, so we are never far away. If you live nearby and are not sure whether we reach you, just ask."
+      },
+      {
+        "q": "Do you offer free landscaping quotes?",
+        "a": "Yes. Every quote is free and obligation-free, with no call-out fee. We come out to your property, look at the site, talk through what you want, and give you a clear, itemised price, so you know exactly what you are paying for before any work starts."
+      },
+      {
+        "q": "How much does landscaping cost in The Hills Shire?",
+        "a": "It depends on the job. A garden tidy-up costs far less than a full backyard build with a retaining wall and new turf. We give every client an honest, itemised quote after an on-site visit, so the price reflects your actual yard rather than a generic estimate."
+      },
+      {
+        "q": "How much experience do you have?",
+        "a": "Hill Shire Landscaping is a family-owned business with over 15 years of landscaping across The Hills Shire and Sydney's north-west. That time on local jobs means we know the soil, slopes and conditions out here, and which work actually lasts."
+      },
+      {
+        "q": "Do you remove and prune trees?",
+        "a": "Yes. We handle tree removal, pruning and cutting, then clean up and cart away the mess when we finish. For larger trees or anything near power lines, we will tell you the safest way to tackle the job before any work begins."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "a1gardeningsydney.com.au",
+        "note": "Ranks with an exact-match H1 and title, 2,239 words built around 6 Hills-specific terrain and property-type sections, and 9 schema types including Service and AdministrativeArea."
+      },
+      {
+        "domain": "hillslandscapers.com.au",
+        "note": "Covers more depth at 2,057 words and leads with design and planning in its H1 and title."
+      },
+      {
+        "domain": "www.urbanlandscapingandpaving.com.au",
+        "note": "Shows LocalBusiness and Organization schema plus 6 long, job-specific reviews that describe real retaining wall and driveway projects."
+      },
+      {
+        "domain": "hawkinscivilcontracting.com.au",
+        "note": "Adds a local council and planning section, a site considerations section and a recent projects block, despite only 657 words."
+      },
+      {
+        "domain": "www.greenwaylandscapes.com.au",
+        "note": "Lists niche services (decking, water features, lighting, drainage and irrigation) and a clear insured and guaranteed trust line, though its content is thin at 215 words."
+      }
+    ]
+  },
+  "aiUsd": 0.3276,
+  "reportAt": "2026-12-24T05:18:42.640Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
 }
