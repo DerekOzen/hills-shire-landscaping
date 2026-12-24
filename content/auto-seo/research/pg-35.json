@@ -40,28 +40,200 @@
       "domain": "a1gardeningsydney.com.au",
       "title": "Landscaping The Hills Shire | Design & Care",
       "position": 14
-    },
-    {
-      "url": "https://hillsdistrictlandscapingcompany.com.au/",
-      "domain": "hillsdistrictlandscapingcompany.com.au",
-      "title": "Hills District Hills District Landscaping Company | Professional ...",
-      "position": 16
-    },
-    {
-      "url": "https://www.urbanandruraldesign.com.au/landscape-design/hills-shire-landscape-design/",
-      "domain": "urbanandruraldesign.com.au",
-      "title": "Hills Shire Landscape Design - Urban and Rural ...",
-      "position": 17
-    },
-    {
-      "url": "http://modelandscapes.com.au/",
-      "domain": "modelandscapes.com.au",
-      "title": "Mode Landscapes: Landscaper Hills District | Landscaping ...",
-      "position": 18
     }
   ],
-  "keywords": [],
-  "costUsd": 0.012,
+  "keywords": [
+    {
+      "keyword": "urban landscape",
+      "volume": 590,
+      "difficulty": 16,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "urban landscaping",
+      "volume": 590,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hills garden",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hills gardening",
+      "volume": 480,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hill landscaping",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hills landscape",
+      "volume": 210,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hills landscaping",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hillside fencing",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "landscapers hillside",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "blacktown landscapers",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "blacktown landscaping",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "urban grounds and gardens",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "landscapers blacktown",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "landscaping blacktown",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hills garden service",
+      "volume": 110,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "urban exteriors",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "landscaper parramatta",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "landscapers castle hill",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "landscapers parramatta",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "landscapes liverpool",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "landscaping castle hill",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "landscaping in liverpool",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "landscaping parramatta",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "urban edge landscaping",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "urban creativity",
+      "volume": 70,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "landscape and driveway",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "urban landscape and design",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0516,
   "engine": "seranking",
   "market": "au",
   "language": "en",
@@ -754,5 +926,239 @@
       }
     ],
     "ownPosition": 2
-  }
+  },
+  "chosen": [
+    "https://hillslandscapers.com.au/",
+    "https://www.urbanlandscapingandpaving.com.au/",
+    "https://hawkinscivilcontracting.com.au/hills-district/",
+    "https://www.greenwaylandscapes.com.au/",
+    "https://a1gardeningsydney.com.au/nsw/landscaping-the-hills-shire/"
+  ],
+  "chosenAt": "2026-12-24T05:17:12.047Z",
+  "chosenBy": "derek",
+  "ours": {
+    "url": "/",
+    "ok": true,
+    "title": "Landscaping The Hills Shire | Hill Shire Landscaping | Castle Hill, Kellyville & Dural",
+    "meta": "Hill Shire Landscaping — 15+ years of soft & hard landscaping across The Hills Shire, NSW. Gardening, tree services, retaining walls, paving & turf. Free quotes. Call 0451 267 287.",
+    "h1": "Landscaping in The Hills Shire, done properly.",
+    "headings": [
+      "H1: Landscaping in The Hills Shire, done properly.",
+      "H2: Landscaping & Garden Services Across The Hills Shire",
+      "H3: Landscape Design & Construction",
+      "H3: Gardening & Maintenance",
+      "H3: Mulching",
+      "H3: Weeding",
+      "H3: Tree Services",
+      "H3: Retaining Walls",
+      "H3: Paving & Driveways",
+      "H3: Turf Laying",
+      "H2: Your Local, Family-Owned Hills District Landscapers",
+      "H2: Simple, from quote to finished yard",
+      "H3: Get in touch",
+      "H3: Free on-site quote",
+      "H3: We get to work",
+      "H3: Enjoy & maintain",
+      "H2: Get your free landscaping quote today",
+      "H2: Landscapers Servicing Castle Hill, Kellyville, Baulkham Hills & The Hills District",
+      "H2: Trusted by Homeowners Across The Hills Shire",
+      "H2: Frequently asked questions",
+      "H3: Get a free quote",
+      "H2: Ready to transform your yard?"
+    ],
+    "words": 1074,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://hillslandscapers.com.au/",
+      "ok": true,
+      "title": "Landscaping, Design & Planning, Hills District, NSW",
+      "meta": "Offering professional and affordable landscaping services in the Sydney Hills District, call us today on 02 8488 8035 for a free quotation and site visit.",
+      "h1": "Landscaping, Design & Planning, The Hills District, NSW",
+      "headings": [
+        "H1: Landscaping, Design & Planning, The Hills District, NSW",
+        "H3: Contact Us Today For A Free Quotation",
+        "H2: Landscaping Services",
+        "H3: Driveway Paving",
+        "H3: Brickwork",
+        "H3: Landscaping",
+        "H3: Garden and Pool Makeovers",
+        "H3: Retaining Walls",
+        "H3: Patios, Pathways, and Courtyards",
+        "H3: Regular Maintenance",
+        "H3: Contact Us Today For A Free Quotation",
+        "H3: Landscaping Supplies"
+      ],
+      "words": 2057,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.urbanlandscapingandpaving.com.au/",
+      "ok": true,
+      "title": "Expert Landscaping & Driveway Construction | Hills District, Parramatta & Blacktown",
+      "meta": "Professional landscaping, retaining wall, and driveway construction services in the Hills District, Parramatta, and Blacktown. Over 20 years of experience. Contact us today!",
+      "h1": "Starts With You",
+      "headings": [
+        "H2: The Perfect Outdoor Living",
+        "H1: Starts With You",
+        "H3: Urban Landscaping and Paving - Professional Landscaping and Construction Services in the Hills District and surround",
+        "H2: Specialised Concrete Sleeper Retaining Walls",
+        "H2: Driveway Construction and Concreting",
+        "H2: and Paving Solutions",
+        "H2: Retaining Walls",
+        "H2: Landscape Construction including pool surrounds, decks and fencing",
+        "H2: Softscapes",
+        "H2: Beau and his team were an absolute lifesaver! After dealing with several different contractors who either delayed ou",
+        "H2: Beau, and Jackson and Ben, at Urban Landscaping and Paving were professional and conscientiousness! They brilliantly",
+        "H2: I hired Beau to do a full landscape of our newly built property. The job includes: - excavating and levelling the gr",
+        "H2: Beau and his team did an amazing job. Not only did he produce a great retainer wall he navigated a tricky situation ",
+        "H2: We were delighted with Beau and the outcome with our driveway paving. The whole process was on time, cost effective ",
+        "H2: Beau helped us put in a retaining wall that was up to 1.6m tall and around 35m long with fence on top. He was really"
+      ],
+      "words": 1177,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "Organization",
+        "LocalBusiness"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://hawkinscivilcontracting.com.au/hills-district/",
+      "ok": true,
+      "title": "Award Winning Landscaping Hills District | 10+ Yrs Experience",
+      "meta": "Want to upgrade your outdoor space? Our landscaping Hills District team delivers visually striking, functional, and long-lasting results. ✅ Get a free quote!",
+      "h1": "Award Winning Landscaping Hills District",
+      "headings": [
+        "H1: Award Winning Landscaping Hills District",
+        "H2: Landscapes Built For Beauty & Endurance",
+        "H2: Professional Landscaping Hills District Homeowners Trust",
+        "H2: Hills District Landscaping Services",
+        "H3: Retaining Walls",
+        "H3: Retaining Walls",
+        "H3: Landscape Design",
+        "H3: Landscape Design",
+        "H3: Landscape Construction",
+        "H3: Landscape Construction",
+        "H3: Demolition & Excavation",
+        "H3: Demolition & Excavation",
+        "H3: Turf Installation",
+        "H3: Turf Installation",
+        "H3: Concreting",
+        "H3: Concreting",
+        "H4: Ready To Transform Your Outdoor Space?",
+        "H2: Local Landscaping Hills District",
+        "H3: Suburbs We Serve",
+        "H2: Our Latest Projects",
+        "H3: Bowral, NSW",
+        "H3: Nelson, NSW",
+        "H3: Picton, NSW",
+        "H2: #1 Landscapers Hills District",
+        "H3: Why Clients Love Working With Us?",
+        "H4: Proven Expertise",
+        "H4: Tailored Solutions",
+        "H4: Complete Service",
+        "H2: Local Council & Planning Information",
+        "H3: Hills District Council Approvals & DA Requirements",
+        "H3: Hills District Landscape & Site Considerations",
+        "H4: Ready To Transform Your Outdoor Space?"
+      ],
+      "words": 657,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.greenwaylandscapes.com.au/",
+      "ok": true,
+      "title": "Greenway Landscapes Award Winning Landscapers - Hills District Sydney",
+      "meta": "Greenway Landscapes are Award Winning Landscapers in The Hills District Sydney. Affordable Landscaping &amp; Garden Maintenance Call us now 0418 607 124",
+      "h1": "",
+      "headings": [
+        "H2: WHY CHOOSE US ?",
+        "H3: Located in The Hills District Sydney, Greenway Landscapes offers professional and innovative landscaping designs at ",
+        "H3: Book your landscaping project today and we will organise a free onsite quotation.",
+        "H3: BOOK YOUR PROJECT NOW",
+        "H3: Garden Construction",
+        "H3: Retaining Walls",
+        "H3: Timber Decking",
+        "H3: Water Features",
+        "H3: Garden Lighting",
+        "H3: Paving",
+        "H3: Lawns & Turf",
+        "H3: Drainage & Irrigation",
+        "H6: Fully Insured All Work Guaranteed"
+      ],
+      "words": 215,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://a1gardeningsydney.com.au/nsw/landscaping-the-hills-shire/",
+      "ok": true,
+      "title": "Landscaping The Hills Shire | Design & Care | A1 Gardening",
+      "meta": "Full-service landscaping for The Hills Shire&#039;s big blocks on rolling clay soil. Design, construction and ongoing maintenance. 15+ yrs, 7 days, $0 quote.",
+      "h1": "Landscaping The Hills Shire",
+      "headings": [
+        "H1: Landscaping The Hills Shire",
+        "H2: Our services across The Hills Shire",
+        "H3: Landscaping & design",
+        "H3: Gardening & maintenance",
+        "H3: Paving & retaining walls",
+        "H3: Tree services",
+        "H2: Room to move: big backyards across the Hills",
+        "H2: Acreage and rural blocks at Dural, Kenthurst and Annangrove",
+        "H2: Undulating ground, clay and shale under the garden",
+        "H2: Establishing a garden on a new north west estate",
+        "H2: Mature gardens in the established suburbs",
+        "H2: Pools, entertaining and keeping a big garden in shape",
+        "H2: From first call to finished garden, in four steps",
+        "H3: Talk it through",
+        "H3: On-site quote",
+        "H3: Design & schedule",
+        "H3: Build & tidy up",
+        "H2: Outdoor projects for The Hills Shire properties",
+        "H3: Backyard transformations",
+        "H3: Paving, driveways & retaining walls",
+        "H2: From Castle Hill out to the acreage and new estates",
+        "H2: The Hills Shire landscaping questions",
+        "H2: Get a free quote for your The Hills Shire project",
+        "H3: Request your free quote"
+      ],
+      "words": 2239,
+      "faqs": 6,
+      "schemaTypes": [
+        "Organization",
+        "Place",
+        "ImageObject",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "Service",
+        "AdministrativeArea"
+      ],
+      "tables": 0
+    }
+  ]
 }
