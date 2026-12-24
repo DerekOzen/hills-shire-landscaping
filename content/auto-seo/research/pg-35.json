@@ -1481,7 +1481,10 @@
         "domain": "www.greenwaylandscapes.com.au",
         "note": "Lists niche services (decking, water features, lighting, drainage and irrigation) and a clear insured and guaranteed trust line, though its content is thin at 215 words."
       }
-    ]
+    ],
+    "ket": {
+      "none": true
+    }
   },
   "aiUsd": 0.3276,
   "reportAt": "2026-12-24T05:18:42.640Z",
