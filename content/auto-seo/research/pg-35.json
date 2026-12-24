@@ -1,0 +1,24 @@
+{
+  "pageId": "pg-35",
+  "path": "/",
+  "keyword": "landscaping the hills shire",
+  "createdAt": "2026-12-24T05:12:01.512Z",
+  "by": "derek",
+  "serpTaskId": "se:249590398",
+  "serpDone": false,
+  "location": {
+    "code": 9112656,
+    "name": "The Hills Shire Council, NSW"
+  },
+  "competitors": [],
+  "keywords": [],
+  "costUsd": 0.012,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249590398",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10
+}
