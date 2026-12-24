@@ -1,0 +1,31 @@
+{
+  "settings": {
+    "locations": [
+      {
+        "code": 9112656,
+        "name": "The Hills Shire Council, NSW"
+      }
+    ],
+    "location": {
+      "code": 9112656,
+      "name": "The Hills Shire Council, NSW"
+    },
+    "business": "Hill Shire Landscaping",
+    "services": [
+      "Homeowners",
+      "commercial property owners and managers looking for landscaping and gardening services across The Hills Shire District"
+    ],
+    "source": "Auto-SEO settings",
+    "confirmedAt": "2026-12-24T05:09:36.768Z",
+    "confirmedBy": "derek",
+    "keywordLocation": true,
+    "market": "au",
+    "service": "Landscaping",
+    "competitors": [],
+    "exclude": [],
+    "notes": "Services not offered: Major civil engineering or anything which is not related to landscaping and gardening.. Claims to avoid: Avoid promising guaranteed council approvals or exact project completion timelines.. Licence: Licenced. Years in business: 15+. Audience: Homeowners, residential property owners, and commercial property managers in Sydney looking for professional landscape design and construction. Write in Australian English.",
+    "updatedAt": "2026-12-24T05:09:36.768Z",
+    "updatedBy": "derek"
+  },
+  "runs": {}
+}
