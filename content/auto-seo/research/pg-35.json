@@ -5,12 +5,61 @@
   "createdAt": "2026-12-24T05:12:01.512Z",
   "by": "derek",
   "serpTaskId": "se:249590398",
-  "serpDone": false,
+  "serpDone": true,
   "location": {
     "code": 9112656,
     "name": "The Hills Shire Council, NSW"
   },
-  "competitors": [],
+  "competitors": [
+    {
+      "url": "https://hillslandscapers.com.au/",
+      "domain": "hillslandscapers.com.au",
+      "title": "Landscaping, Design & Planning, Hills District, NSW",
+      "position": 4
+    },
+    {
+      "url": "https://www.urbanlandscapingandpaving.com.au/",
+      "domain": "urbanlandscapingandpaving.com.au",
+      "title": "Expert Landscaping & Driveway Construction | Hills ...",
+      "position": 5
+    },
+    {
+      "url": "https://hawkinscivilcontracting.com.au/hills-district/",
+      "domain": "hawkinscivilcontracting.com.au",
+      "title": "Award Winning Landscaping Hills District",
+      "position": 6
+    },
+    {
+      "url": "https://www.greenwaylandscapes.com.au/",
+      "domain": "greenwaylandscapes.com.au",
+      "title": "Greenway Landscapes Award Winning Landscapers - Hills ...",
+      "position": 7
+    },
+    {
+      "url": "https://a1gardeningsydney.com.au/nsw/landscaping-the-hills-shire/",
+      "domain": "a1gardeningsydney.com.au",
+      "title": "Landscaping The Hills Shire | Design & Care",
+      "position": 14
+    },
+    {
+      "url": "https://hillsdistrictlandscapingcompany.com.au/",
+      "domain": "hillsdistrictlandscapingcompany.com.au",
+      "title": "Hills District Hills District Landscaping Company | Professional ...",
+      "position": 16
+    },
+    {
+      "url": "https://www.urbanandruraldesign.com.au/landscape-design/hills-shire-landscape-design/",
+      "domain": "urbanandruraldesign.com.au",
+      "title": "Hills Shire Landscape Design - Urban and Rural ...",
+      "position": 17
+    },
+    {
+      "url": "http://modelandscapes.com.au/",
+      "domain": "modelandscapes.com.au",
+      "title": "Mode Landscapes: Landscaper Hills District | Landscaping ...",
+      "position": 18
+    }
+  ],
   "keywords": [],
   "costUsd": 0.012,
   "engine": "seranking",
@@ -20,5 +69,690 @@
   "seTaskId": "249590398",
   "seDone": false,
   "seCityUsed": true,
-  "seCredits": 10
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-24T05:15:34.653Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.thehills.nsw.gov.au/Business-Building/Business/Council-Business-Support/Local-Business-Directory-for-MyCity/The-Other-Side-Landscapes",
+        "domain": "thehills.nsw.gov.au",
+        "title": "The Other Side Landscapes",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://hillshirelandscaping.com.au/contact/",
+        "domain": "hillshirelandscaping.com.au",
+        "title": "Free Quotes Across The Hills ... - Contact Hill Shire Landscaping",
+        "kind": "own"
+      },
+      {
+        "position": 3,
+        "url": "https://www.thehills.nsw.gov.au/Business-Building/Business/Council-Business-Support/Local-Business-Directory-for-MyCity/Estate-Landscapers",
+        "domain": "thehills.nsw.gov.au",
+        "title": "Estate Landscapers",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://hillslandscapers.com.au/",
+        "domain": "hillslandscapers.com.au",
+        "title": "Landscaping, Design & Planning, Hills District, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.urbanlandscapingandpaving.com.au/",
+        "domain": "urbanlandscapingandpaving.com.au",
+        "title": "Expert Landscaping & Driveway Construction | Hills ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://hawkinscivilcontracting.com.au/hills-district/",
+        "domain": "hawkinscivilcontracting.com.au",
+        "title": "Award Winning Landscaping Hills District",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.greenwaylandscapes.com.au/",
+        "domain": "greenwaylandscapes.com.au",
+        "title": "Greenway Landscapes Award Winning Landscapers - Hills ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.yellowpages.com.au/the-hills-shire-council-nsw/landscape-contractors-designers/open-24-hours?page=4",
+        "domain": "yellowpages.com.au",
+        "title": "Landscaping in The Hills Shire Council, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 9,
+        "url": "https://www.facebook.com/groups/2090694557842967/posts/3931579040421167/",
+        "domain": "facebook.com",
+        "title": "What are some good landscaping referrals in Hills District?",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://www.greenwaylandscapes.com.au/",
+        "domain": "greenwaylandscapes.com.au",
+        "title": "Greenway Landscapes",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://a1gardeningsydney.com.au/nsw/landscaping-the-hills-shire/",
+        "domain": "a1gardeningsydney.com.au",
+        "title": "Landscaping The Hills Shire | Design & Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.thehills.nsw.gov.au/Business-Building/Business/Council-Business-Support/Local-Business-Directory-for-MyCity/LawnQ",
+        "domain": "thehills.nsw.gov.au",
+        "title": "LawnQ",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://hillsdistrictlandscapingcompany.com.au/",
+        "domain": "hillsdistrictlandscapingcompany.com.au",
+        "title": "Hills District Hills District Landscaping Company | Professional ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.urbanandruraldesign.com.au/landscape-design/hills-shire-landscape-design/",
+        "domain": "urbanandruraldesign.com.au",
+        "title": "Hills Shire Landscape Design - Urban and Rural ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "http://modelandscapes.com.au/",
+        "domain": "modelandscapes.com.au",
+        "title": "Mode Landscapes: Landscaper Hills District | Landscaping ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.insideoutlandscapers.com.au/",
+        "domain": "insideoutlandscapers.com.au",
+        "title": "Hills District Landscapers, Inside Out Landscaping",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://hillslandscapes.com.au/",
+        "domain": "hillslandscapes.com.au",
+        "title": "Hills Landscaping and Paving: The Hills & Hawkesbury",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://hipages.com.au/find/landscaper_gardener_landscape_construction/hills_district_region",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Landscape Construction in Hills District NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 22,
+        "url": "https://www.dalandscapeplans.com.au/hills-shire-landscape-designer/",
+        "domain": "dalandscapeplans.com.au",
+        "title": "HILLS DISTRICT LANDSCAPE DESIGN - Council DA ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.yellowpages.com.au/the-hills-shire-council-nsw/landscape-contractors-designers?page=6",
+        "domain": "yellowpages.com.au",
+        "title": "Landscaping in The Hills Shire Council, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 24,
+        "url": "https://www.thehills.nsw.gov.au/Community/Your-Environment/Trees-and-Streetscapes",
+        "domain": "thehills.nsw.gov.au",
+        "title": "Trees and Streetscapes",
+        "kind": "directory"
+      },
+      {
+        "position": 25,
+        "url": "https://www.facebook.com/HillsLandscapingandPaving/",
+        "domain": "facebook.com",
+        "title": "Hills landscaping and paving | Hawkesbury NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 26,
+        "url": "https://sydneygardeners.com.au/hills-district-gardening/",
+        "domain": "sydneygardeners.com.au",
+        "title": "Hills District Gardening Services | Expert Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.localsearch.com.au/find/landscapers/baulkham-hills-nsw-2153",
+        "domain": "localsearch.com.au",
+        "title": "The BEST Landscapers in Baulkham Hills NSW - Localsearch",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://www.proscapelandscapes.com.au/landscaping-hills-district/",
+        "domain": "proscapelandscapes.com.au",
+        "title": "Landscaping The Hills District",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://hillshomelandscaping.online/",
+        "domain": "hillshomelandscaping.online",
+        "title": "Hills Home Landscaping",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://abloomgardening.com.au/landscaping-gardening/hills-district",
+        "domain": "abloomgardening.com.au",
+        "title": "Landscaping & Gardening Hills District | Abloom",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://hillshirelandscaping.com.au/retainer-walls/",
+        "domain": "hillshirelandscaping.com.au",
+        "title": "Retaining Walls The Hills Shire - Hill ShireLANDSCAPING",
+        "kind": "own"
+      },
+      {
+        "position": 32,
+        "url": "https://www.thelandscapebrigade.com.au/locations/hills-district",
+        "domain": "thelandscapebrigade.com.au",
+        "title": "Landscaping Hills District | Landscape Brigade",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.airtasker.com/au/services/landscape-design/baulkham-hills-hawkesbury/",
+        "domain": "airtasker.com",
+        "title": "The 10 Best Landscape Designers in Baulkham Hills & ...",
+        "kind": "directory"
+      },
+      {
+        "position": 34,
+        "url": "https://www.dapplelandscapedesign.com.au/Contact-Us/The-Hills.htm",
+        "domain": "dapplelandscapedesign.com.au",
+        "title": "Landscape Designers Sydney Hills District",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.thehills.nsw.gov.au/Business-Building/Business/Council-Business-Support/Local-Business-Directory-for-MyCity/My-Professional-Services",
+        "domain": "thehills.nsw.gov.au",
+        "title": "My Professional Services",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://nativeoutlandlandscapingco.com/locations/hills-district/",
+        "domain": "nativeoutlandlandscapingco.com",
+        "title": "Landscaping Hills District - Native Outland",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://abargaingardener.com.au/nsw/landscaping-the-hills-shire/",
+        "domain": "abargaingardener.com.au",
+        "title": "The Hills Shire Landscaping - Family, Acreage & Estate ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://sydneylandscaping.au/baulkham-hills-landscapers/",
+        "domain": "sydneylandscaping.au",
+        "title": "Best Baulkham Hills Landscapers",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.artviewlandscapes.com.au/services/hills-district-garden-maintenance/",
+        "domain": "artviewlandscapes.com.au",
+        "title": "Landscaping & Garden Maintenance Hills District",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://jimsmowing.com.au/locations/nsw/hills-district/",
+        "domain": "jimsmowing.com.au",
+        "title": "Jim's Mowing Hills District | Lawn Mowing & Gardening ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.shirelandscaping.com.au/",
+        "domain": "shirelandscaping.com.au",
+        "title": "Shire Landscaping | Sutherland Shire Landscapers",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://shawlandscapegroup.com.au/",
+        "domain": "shawlandscapegroup.com.au",
+        "title": "Leading Landscapers in Wollongong: Design, Construct ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://trinityls.com.au/locations/landscaping-hills-district/",
+        "domain": "trinityls.com.au",
+        "title": "Landscaping Hills District - Local Landscapers",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.thehills.nsw.gov.au/Business-Building/Business/Council-Business-Support/Local-Business-Directory-for-MyCity/Urban-and-Rural-Design",
+        "domain": "thehills.nsw.gov.au",
+        "title": "Urban and Rural Design",
+        "kind": "directory"
+      },
+      {
+        "position": 45,
+        "url": "https://fanscapingtastic.com.au/best-landscapers-in-hills-district/",
+        "domain": "fanscapingtastic.com.au",
+        "title": "Best Landscapers In Hills District: Where and How To Find ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://hillslandscapes.com.au/landscaping-hills-district/castle-hill/",
+        "domain": "hillslandscapes.com.au",
+        "title": "Landscaping Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://hillshirelandscaping.com.au/services/",
+        "domain": "hillshirelandscaping.com.au",
+        "title": "Landscaping Services The Hills Shire",
+        "kind": "own"
+      },
+      {
+        "position": 48,
+        "url": "https://allgreen-gardening-landscaping.com.au/landscaping-the-hills-shire/",
+        "domain": "allgreen-gardening-landscaping.com.au",
+        "title": "Landscaping The Hills Shire | Acreage & Big Blocks",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://shiregardens.com.au/",
+        "domain": "shiregardens.com.au",
+        "title": "Shire Gardens – Shire Gardens",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://simonsmowing.com.au/baulkham-hills/",
+        "domain": "simonsmowing.com.au",
+        "title": "Baulkham Hills - Simon's Mowing | Gardening & Lawncare ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://thehillshedgeman.com.au/",
+        "domain": "thehillshedgeman.com.au",
+        "title": "The Hills Hedge Man: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://quick-cut.com.au/the-hills-shire/",
+        "domain": "quick-cut.com.au",
+        "title": "Lawn and Garden Mowing Services The Hills Shire",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.hillsshireexcavations.com.au/",
+        "domain": "hillsshireexcavations.com.au",
+        "title": "Hills Shire Excavations The Hills District, NSW, Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://hipages.com.au/find/landscaper_gardener/hills_district_region",
+        "domain": "hipages.com.au",
+        "title": "Best Landscapers in Hills District NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://www.landscapedgarden.com.au/",
+        "domain": "landscapedgarden.com.au",
+        "title": "The Landscaped Garden - Landscaping Blue Mountains",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://nowandzenlandscapes.com.au/services/landscape-design/",
+        "domain": "nowandzenlandscapes.com.au",
+        "title": "Landscape Design & Landscaping Services | Now & Zen",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.yellowpages.com.au/the-hills-shire-council-nsw-1730/landscape-contractors-designers",
+        "domain": "yellowpages.com.au",
+        "title": "Landscaping in The Hills Shire Council, NSW 1730",
+        "kind": "directory"
+      },
+      {
+        "position": 58,
+        "url": "https://paulrobinslandscaping.com.au/",
+        "domain": "paulrobinslandscaping.com.au",
+        "title": "Wollongong Landscaping Garden Services Illawarra Dapto ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.hillsmowing.com.au/",
+        "domain": "hillsmowing.com.au",
+        "title": "Mowing | Hills garden care | Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.thehills.nsw.gov.au/Community/Your-Environment/Trees-and-Streetscapes/Trees-on-Private-Land",
+        "domain": "thehills.nsw.gov.au",
+        "title": "Trees on Private Land",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://www.alignedlandscapes.com.au/",
+        "domain": "alignedlandscapes.com.au",
+        "title": "Aligned Landscapes 2025",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://allworkslandscapes.com.au/",
+        "domain": "allworkslandscapes.com.au",
+        "title": "Allworks Landscapes: Professional Landscaping Services in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.hillspropertymanagement.com.au/services/landscaping",
+        "domain": "hillspropertymanagement.com.au",
+        "title": "Landscaping & Garden Design Seven Hills & Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://hillslandscapers.com.au/paving/",
+        "domain": "hillslandscapers.com.au",
+        "title": "Paving - Hills Landscaping",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.northernlandscape.services/",
+        "domain": "northernlandscape.services",
+        "title": "Northern Landscape Services: Landscaper Wollongong",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://njblandscapes.com.au/",
+        "domain": "njblandscapes.com.au",
+        "title": "NJB Landscapes | Bringing Outdoor Visions to Life in Bulli ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.truelocal.com.au/the-hill-nsw-2300/landscape-contractors",
+        "domain": "truelocal.com.au",
+        "title": "Landscape Contractors in The Hill, NSW 2300",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://www.thehills.nsw.gov.au/Business-Building/Business/Council-Business-Support/Local-Business-Directory-for-MyCity/Greenz-Gardenscaping",
+        "domain": "thehills.nsw.gov.au",
+        "title": "Greenz Gardenscaping",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://hillslandscapes.com.au/landscaping-hills-district/",
+        "domain": "hillslandscapes.com.au",
+        "title": "Landscaping Hills District",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://hillsdistrictgardenmaintenance.com.au/contact/",
+        "domain": "hillsdistrictgardenmaintenance.com.au",
+        "title": "Contact - Hills District Tree & Garden Maintenance",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://hillshirelandscaping.com.au/service-areas/landscaping-kenthurst/",
+        "domain": "hillshirelandscaping.com.au",
+        "title": "Local Landscapers in Kenthurst, NSW",
+        "kind": "own"
+      },
+      {
+        "position": 72,
+        "url": "https://hillsgardening.com.au/about-us/",
+        "domain": "hillsgardening.com.au",
+        "title": "About Us - Hills Gardening & Tree Lopping",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.chillinlandscapes.com.au/",
+        "domain": "chillinlandscapes.com.au",
+        "title": "Some of chillin Landscapes work",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://absolutegardening.com.au/gardening/baulkham-hills",
+        "domain": "absolutegardening.com.au",
+        "title": "Gardening in Baulkham Hills NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://hillsgardenservice.com.au/home/",
+        "domain": "hillsgardenservice.com.au",
+        "title": "Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.yellowpages.com.au/the-hills-shire-council-nsw-1730/landscape-supplies",
+        "domain": "yellowpages.com.au",
+        "title": "Landscape Supplies in The Hills Shire Council, NSW 1730",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://hipages.com.au/find/garden_maintenance/hills_district_region",
+        "domain": "hipages.com.au",
+        "title": "Best Gardeners in Hills District NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 78,
+        "url": "https://lclandscaping.com.au/landscaping-hills-district-sydney/",
+        "domain": "lclandscaping.com.au",
+        "title": "Landscaping Hills District Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://thermgroup.com.au/",
+        "domain": "thermgroup.com.au",
+        "title": "The RM Group",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://hillshirelandscaping.com.au/service-areas/landscaping-glenhaven/",
+        "domain": "hillshirelandscaping.com.au",
+        "title": "Local Landscapers in Glenhaven, NSW",
+        "kind": "own"
+      },
+      {
+        "position": 81,
+        "url": "https://www.tmlandscaping.com.au/home",
+        "domain": "tmlandscaping.com.au",
+        "title": "https://www.tmlandscaping.com.au/home",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.facebook.com/hills.area.mowing/",
+        "domain": "facebook.com",
+        "title": "Hills Area Mowing | Baulkham Hills NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://allgreen-gardening-landscaping.com.au/landscaping-blue-mountains/",
+        "domain": "allgreen-gardening-landscaping.com.au",
+        "title": "Landscaping Blue Mountains | Cool-Climate Gardens",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.hydelandscaping.au/home",
+        "domain": "hydelandscaping.au",
+        "title": "https://www.hydelandscaping.au/home",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://hillslandscapes.com.au/landscaping-hills-district/kellyville/",
+        "domain": "hillslandscapes.com.au",
+        "title": "Landscaping Kellyville",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.cstlandscaping.com.au/",
+        "domain": "cstlandscaping.com.au",
+        "title": "https://www.cstlandscaping.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://hillshirelandscaping.com.au/mulching/",
+        "domain": "hillshirelandscaping.com.au",
+        "title": "Mulching Services The Hills Shire",
+        "kind": "own"
+      },
+      {
+        "position": 88,
+        "url": "https://hireus.com.au/listings/landscaping/",
+        "domain": "hireus.com.au",
+        "title": "Landscaping - HireUs Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.sproutandstonelandscaping.com.au/",
+        "domain": "sproutandstonelandscaping.com.au",
+        "title": "https://www.sproutandstonelandscaping.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.localbusinessguide.com.au/access/report/1509073",
+        "domain": "localbusinessguide.com.au",
+        "title": "Update or Report a Local Business Guide Listing",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://hillslandscapes.com.au/landscaping-hawkesbury/kurrajong/",
+        "domain": "hillslandscapes.com.au",
+        "title": "Landscaping Kurrajong",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.facebook.com/Chillinlandscapes/",
+        "domain": "facebook.com",
+        "title": "Chillin Landscapes | Lismore NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://thehillstreecutting.com.au/category/landscaping",
+        "domain": "thehillstreecutting.com.au",
+        "title": "Landscaping - Arborist The Hills Shire",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://hillshirelandscaping.com.au/service-areas/landscaping-dural/",
+        "domain": "hillshirelandscaping.com.au",
+        "title": "Local Landscapers in Dural, NSW - Hill ShireLANDSCAPING",
+        "kind": "own"
+      },
+      {
+        "position": 95,
+        "url": "https://www.yellowpages.com.au/hillsborough-nsw-2290-nsw-2290-nsw-2290-nsw-2290/landscape-contractors-designers?page=3",
+        "domain": "yellowpages.com.au",
+        "title": "Landscaping in Hillsborough Nsw 2290 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://hillslandscapes.com.au/landscaping-hawkesbury/east-kurrajong/",
+        "domain": "hillslandscapes.com.au",
+        "title": "East Kurrajong Landscaping Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.yellowpages.com.au/the-hill-nsw-2300/landscape-contractors?page=2",
+        "domain": "yellowpages.com.au",
+        "title": "Landscape Contractors in The Hill, NSW 2300",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://hillslandscapes.com.au/contact-us/",
+        "domain": "hillslandscapes.com.au",
+        "title": "Request a FREE QUOTE - Hills Landscaping & Paving",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://thehillsarborist.com.au/",
+        "domain": "thehillsarborist.com.au",
+        "title": "Local Arborist The Hills Shire Family Owned Fully Insured",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://hillslandscapes.com.au/stone-tile-paving/",
+        "domain": "hillslandscapes.com.au",
+        "title": "Natural Stone, Tile & Paving - Hills Landscaping & Paving",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 2
+  }
 }
